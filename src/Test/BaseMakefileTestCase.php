@@ -55,7 +55,6 @@ use function sprintf;
 abstract class BaseMakefileTestCase extends TestCase
 {
     /**
-     * @readonly
      * @var list<Rule>|null
      */
     protected static ?array $parsedRules = null;

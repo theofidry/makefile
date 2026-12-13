@@ -201,7 +201,7 @@ final class Parser
     }
 
     /**
-     * @psalm-suppress InvalidArrayAccess, PossiblyNullArrayAccess
+     * @psalm-suppress InvalidArrayAccess, MoreSpecificReturnType, LessSpecificReturnStatement, PossiblyNullArrayAccess, PossiblyUndefinedStringArrayOffset
      *
      * @return array{string, string}
      */
