@@ -21,7 +21,7 @@ jobs:
             matrix:
                 php:
                     # Should be the highest supported PHP version.
-                    - "8.5"
+                    - "8.6"
 
         steps:
             -   name: "Check out repository code"
